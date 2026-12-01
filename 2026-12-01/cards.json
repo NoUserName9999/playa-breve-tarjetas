@@ -1,0 +1,86 @@
+[
+ {
+  "file": "01_hoteles_iberostar_reapertura",
+  "tag": "HOTELES",
+  "big": "700",
+  "title": "cuartos *reabren hoy en Playacar*",
+  "sub": "Iberostar Waves Tucán y Quetzal vuelven tras su remodelación. ¿Estuviste de permiso o te reubicaron? Pide <b>por escrito</b> tu fecha de regreso y que respeten tu <b>antigüedad</b>. Profedet gratis: <b>800&nbsp;911&nbsp;7877</b>.",
+  "source": "Iberostar · Sal! Revista · Hola · Ruptura360",
+  "date": "1 dic 2026"
+ },
+ {
+  "file": "02_clima_martes",
+  "tag": "CLIMA",
+  "big": "28°",
+  "title": "Martes nublado *con lluvia y viento*",
+  "sub": "Máxima de <b>28&nbsp;°C</b> y mínima de 24&nbsp;°C, <b>80% de probabilidad de lluvia</b> y viento del noreste de 13 a 22&nbsp;km/h. El SMN prevé chubascos fuertes en el norte de Q.&nbsp;Roo.",
+  "source": "Meteored · SMN vía N+ y SinEmbargo",
+  "date": "1 dic 2026"
+ },
+ {
+  "file": "03_tesirve_pension_bienestar",
+  "tag": "TE SIRVE",
+  "title": "Pensión Bienestar *de noviembre y diciembre*",
+  "sub": "El pago del bimestre (<b>$6,400</b> para adultos de 65 años o más) se depositó del <b>3 al 27 de noviembre</b>. No esperes otro depósito este mes: revisa el saldo de tu tarjeta del Banco del Bienestar.",
+  "source": "Calendario Bienestar vía Publimetro",
+  "date": "1 dic 2026"
+ },
+ {
+  "file": "04_noticia_parquimetros",
+  "tag": "MOVILIDAD",
+  "title": "¿Adiós al *ticket de estacionamiento*?",
+  "sub": "El síndico Agustín Aguilar propuso en Cabildo que ya no sea obligatorio dejar en el tablero el comprobante del parquímetro: el pago quedaría registrado en <b>Playaparq</b>. Es <b>solo una propuesta</b> y falta votarla.",
+  "source": "Quinta Fuerza",
+  "date": "30 nov 2026"
+ },
+ {
+  "file": "05_sargazo_nivel_bajo",
+  "tag": "SARGAZO",
+  "title": "Sargazo *en nivel bajo* en Playa",
+  "sub": "Punta Esmeralda, Mamitas y El Recodo marcaron <b>nivel bajo</b> en el semáforo No.&nbsp;446 de la SEMA. En la zona norte de Q.&nbsp;Roo, <b>95 de 100 puntos</b> estaban en bajo.",
+  "source": "SEMA vía Ruptura360",
+  "date": "26 nov 2026"
+ },
+ {
+  "file": "06_noticia_rentas_vacacionales",
+  "tag": "NOTICIA",
+  "big": "6,605",
+  "title": "rentas vacacionales *con impuesto local*",
+  "sub": "El Cabildo aprobó que paguen <b>impuestos municipales desde 2027</b>; falta el aval del <b>Congreso del Estado</b>. Según el Ayuntamiento, no suben las tasas para los demás.",
+  "source": "Ruptura360 · Quinta Fuerza (cifra de Siturq)",
+  "date": "17–22 nov 2026"
+ },
+ {
+  "file": "07_hoteles_diciembre_dos_tiempos",
+  "tag": "HOTELES",
+  "title": "Diciembre *llega en dos tiempos*",
+  "sub": "Un directivo hotelero prevé una <b>primera quincena floja</b> y repunte en Navidad; los pequeños hoteles dicen que <b>no llegan a su meta</b> de reservas. ¿Te piden días sin goce? <b>No firmes sin leer</b>. Profedet gratis: <b>800&nbsp;911&nbsp;7877</b>.",
+  "source": "Maya Comunicación · Heraldo de México QRoo",
+  "date": "30 nov 2026"
+ },
+ {
+  "file": "08_movilidad_mobi",
+  "tag": "MOVILIDAD",
+  "title": "Camiones MOBI: *propuesta para Playa*",
+  "sub": "La empresa estatal de transporte entregó su plan para reordenar las rutas; necesita el aval del <b>Cabildo y del Congreso</b>. El servicio arrancaría <b>por etapas en 2027</b>.",
+  "source": "Grupo Animal · Sal! Revista",
+  "date": "29 nov 2026"
+ },
+ {
+  "file": "09_medioambiente_incendios",
+  "tag": "MEDIO AMBIENTE",
+  "big": "100%",
+  "title": "de incendios forestales *apagados en 2026*",
+  "sub": "Según el Ayuntamiento, la temporada cerró con <b>2 incendios</b> (Xpu-Ha y La Sabana) y <b>363 hectáreas</b> afectadas, todos liquidados por Bomberos y Protección Civil.",
+  "source": "Ayuntamiento vía Quinta Fuerza",
+  "date": "30 nov 2026"
+ },
+ {
+  "file": "10_hoteles_registro_jornada",
+  "tag": "TRABAJO",
+  "title": "Tu entrada y salida, *registradas desde enero*",
+  "sub": "Desde el <b>1 de enero de 2027</b> las empresas deben llevar un <b>registro electrónico</b> de tu jornada. Pide tu horario <b>por escrito</b> y anota tú también tus horas. CCL Playa: <b>984&nbsp;688&nbsp;5709</b>.",
+  "source": "LFT art. 132 · Maya Comunicación · Diario de Morelos",
+  "date": "1 dic 2026"
+ }
+]
