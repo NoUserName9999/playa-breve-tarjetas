@@ -1,0 +1,85 @@
+[
+ {
+  "file": "01_hoteles_turnos_46_horas",
+  "tag": "HOTELES",
+  "big": "46 h",
+  "title": "Hoteles 24 horas: *turnos nuevos o pago extra*",
+  "sub": "Desde el <b>1 de enero</b>, según la Secretaría del Trabajo de Q.&nbsp;Roo, deben reacomodar turnos o pagar horas extra, que se pagan <b>al doble</b>. Anota tus horarios. Profedet gratis: <b>800&nbsp;911&nbsp;7877</b>.",
+  "source": "Noticaribe (STyPS Q. Roo y Coparmex)",
+  "date": "1 dic 2026"
+ },
+ {
+  "file": "02_clima_miercoles",
+  "tag": "CLIMA",
+  "big": "29°",
+  "title": "Hoy, nublado *con chubascos*",
+  "sub": "Máxima de <b>29&nbsp;°C</b> y mínima de 24&nbsp;°C, <b>60% de probabilidad de lluvia</b> y viento del noreste de 20 a 34&nbsp;km/h. El SMN prevé chubascos de 5 a 25&nbsp;mm en Q.&nbsp;Roo por el frente frío 9.",
+  "source": "Meteored · SMN vía N+",
+  "date": "2 dic 2026"
+ },
+ {
+  "file": "03_tesirve_tren_maya",
+  "tag": "TE SIRVE",
+  "title": "Tren Maya: *horarios desde Playa*",
+  "sub": "Playa → Cancún: <b>7:47 y 12:00</b>. Cancún → Playa: <b>6:45 y 10:30</b>. Unos 49 minutos. Si vives en Q.&nbsp;Roo, pide la tarifa <b>Turista Local</b> con comprobante de domicilio.",
+  "source": "Heraldo de México Q. Roo",
+  "date": "1 dic 2026"
+ },
+ {
+  "file": "04_medioambiente_humedal_mamitas",
+  "tag": "MEDIO AMBIENTE",
+  "title": "Rellenan humedal *junto a Mamitas*",
+  "sub": "Medio Ambiente municipal confirmó que el relleno, a metros del manglar, <b>no tiene permisos</b>. Al 25 de noviembre no había sellos ni sanción.",
+  "source": "Heraldo de México Q. Roo",
+  "date": "26 nov 2026"
+ },
+ {
+  "file": "05_sargazo_operativo",
+  "tag": "SARGAZO",
+  "title": "Operativo contra sargazo *sigue en diciembre*",
+  "sub": "<b>No se levanta la temporada</b>, según el Gobierno de Q.&nbsp;Roo. La Marina mantiene <b>37 embarcaciones</b> y unas 400 personas en limpieza.",
+  "source": "Heraldo de México Q. Roo · Tribuna de México",
+  "date": "1 dic 2026"
+ },
+ {
+  "file": "06_agua_cristo_rey",
+  "tag": "AGUA",
+  "title": "Red de agua *para Cristo Rey*",
+  "sub": "La segunda etapa cubrirá cerca de <b>la mitad de la colonia</b> y empezaría a operar en <b>2027</b>; entonces se podrá pedir la conexión, según el Ayuntamiento.",
+  "source": "Heraldo de México Q. Roo",
+  "date": "1 dic 2026"
+ },
+ {
+  "file": "07_hoteles_aguinaldo_denuncia",
+  "tag": "HOTELES",
+  "title": "¿Sin aguinaldo? *Denuncia sin dar tu nombre*",
+  "sub": "Deben pagarlo <b>antes del 20 de diciembre</b>: mínimo 15 días de salario. Escribe a <b>trabajo@stypsqroo.gob.mx</b> o ve a la Procuraduría de la Defensa del Trabajo en Av. Tecnológico. Profedet: <b>800&nbsp;911&nbsp;7877</b>.",
+  "source": "Heraldo de México Q. Roo · Ruptura360",
+  "date": "1 dic 2026"
+ },
+ {
+  "file": "08_comunidad_territorio_joven",
+  "tag": "COMUNIDAD",
+  "title": "Territorio Joven, *al 90% en la Colosio*",
+  "sub": "El centro ofrecerá cursos, pláticas y <b>contacto con empleos</b> para unos 200 jóvenes al día. Abriría en <b>2027</b>, según el Instituto de la Juventud municipal.",
+  "source": "Noticaribe",
+  "date": "1 dic 2026"
+ },
+ {
+  "file": "09_cultura_jazz_cacao",
+  "tag": "CULTURA",
+  "title": "Jazz en la Quinta *hasta el 12 de diciembre*",
+  "sub": "Músicos locales en la Quinta Avenida. Luego, la <b>Feria del Cacao y Chocolate</b> en el Parque Fundadores, del <b>12 al 31 de diciembre</b>, según el calendario del Ayuntamiento.",
+  "source": "Ayuntamiento vía Quinta Fuerza · Rio Times",
+  "date": "2 dic 2026"
+ },
+ {
+  "file": "10_trabajo_salario_minimo",
+  "tag": "TRABAJO",
+  "big": "10–12%",
+  "title": "*El aumento que se perfila* para 2027",
+  "sub": "La Conasami ya cerró propuestas; su presidente ve <b>10% como piso</b>. Hoy el salario mínimo es <b>$315.04 al día</b>. El nuevo rige desde el 1 de enero: revisa tu recibo.",
+  "source": "Mediastintas · Expansión",
+  "date": "1 dic 2026"
+ }
+]
