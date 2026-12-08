@@ -1,0 +1,88 @@
+[
+ {
+  "file": "01_hoteles_salario_348",
+  "tag": "HOTELES",
+  "big": "$348.12",
+  "title": "pesos diarios: *nuevo salario* en 2027",
+  "sub": "El salario mínimo sube <b>10.5%</b> desde el <b>1 de enero</b> (hoy es $315.04). Ese día la jornada máxima baja a <b>46 horas</b> sin recorte de sueldo. Revisa tu primer recibo; dudas: Profedet <b>800&nbsp;911&nbsp;7877</b>.",
+  "source": "Gobierno de México · Heraldo Q. Roo · Infobae",
+  "date": "7 dic 2026"
+ },
+ {
+  "file": "02_clima_martes",
+  "tag": "CLIMA",
+  "big": "29°",
+  "title": "Martes *templado y con brisa*",
+  "sub": "Máxima de <b>29&nbsp;°C</b> y mínima de 26&nbsp;°C, <b>30% de probabilidad de lluvia</b> y viento del noreste de 15 a 28&nbsp;km/h. El frente frío 11 trae lluvias fuertes al centro del estado.",
+  "source": "Meteored Playa del Carmen · SMN vía Noticaribe",
+  "date": "8 dic 2026"
+ },
+ {
+  "file": "03_colonias_obras_fin_de_ano",
+  "tag": "COLONIAS",
+  "big": "18",
+  "title": "obras *por terminar este mes*",
+  "sub": "Pavimentación, agua potable y espacios públicos por más de <b>350 mdp</b>, según la Subsecretaría de Infraestructura municipal. La rehabilitación de <b>12 parques</b> todavía no empieza.",
+  "source": "De Luna",
+  "date": "1 dic 2026"
+ },
+ {
+  "file": "04_noticia_ley_ingresos_2027",
+  "tag": "NOTICIA",
+  "title": "Congreso aprueba la *Ley de Ingresos 2027* de Playa",
+  "sub": "El Cabildo la propuso con más de <b>5,051 mdp</b>, 12% más que en 2026. Según el Ayuntamiento, <b>no hay impuestos nuevos</b>; los hoteleros advierten alzas en derechos municipales.",
+  "source": "El Apogeo · Ruptura360 · De Luna",
+  "date": "7 dic 2026"
+ },
+ {
+  "file": "05_sargazo_semaforo_7dic",
+  "tag": "SARGAZO",
+  "big": "120",
+  "title": "de 140 playas *en nivel bajo*",
+  "sub": "Según el semáforo del sargazo del <b>7 de diciembre</b>, la mayoría de los puntos de Playa del Carmen siguen en <b>nivel bajo</b>. Los focos rojos están en el sur del estado.",
+  "source": "Semáforo SEMA vía Quintana Roo Hoy · Reportur",
+  "date": "7 dic 2026"
+ },
+ {
+  "file": "06_trabajo_salario_reacciones",
+  "tag": "TRABAJO",
+  "title": "Salario 2027: *aplausos y reclamos*",
+  "sub": "Empresarios del Caribe (CCE y Coparmex) lo respaldan y piden <b>más productividad</b>. Un dirigente de la CTM en el estado lo llama <b>insuficiente</b>: dice que una familia necesita unos $700 al día.",
+  "source": "Heraldo de México Q. Roo · Quintana Roo Hoy",
+  "date": "7 dic 2026"
+ },
+ {
+  "file": "07_hoteles_vacantes_croc",
+  "tag": "EMPLEO",
+  "big": "300",
+  "title": "vacantes *en hoteles de Playa*",
+  "sub": "Hasta 300 se abrieron en una semana, <b>según la CROC</b>, que espera más contrataciones en diciembre y enero. Bolsa de trabajo municipal: <b>Av. 20 Norte entre calles 8 y 10</b>, Centro.",
+  "source": "Noticaribe · Quintana Roo Hoy",
+  "date": "7 dic 2026"
+ },
+ {
+  "file": "08_comunidad_modulos_bienestar",
+  "tag": "COMUNIDAD",
+  "big": "6,016",
+  "title": "personas atendidas *en 41 comunidades*",
+  "sub": "Consultas médicas, asesoría legal, Registro Civil y bienestar animal llegaron con <b>módulos itinerantes</b> desde enero de 2025, según el Ayuntamiento. Cerraron 2026 en <b>Los Faisanes</b>.",
+  "source": "Ayuntamiento de Playa del Carmen",
+  "date": "5 dic 2026"
+ },
+ {
+  "file": "09_tesirve_norte_jueves",
+  "tag": "TE SIRVE",
+  "title": "Jueves: *posible norte*",
+  "sub": "Según el SMN, podría haber rachas de <b>40 a 60&nbsp;km/h</b> y olas de 1 a 2 metros. Si vas a Cozumel, revisa antes los avisos de la <b>Capitanía de Puerto</b>.",
+  "source": "SMN vía Noticaribe · Meteored",
+  "date": "7 dic 2026"
+ },
+ {
+  "file": "10_hoteles_aguinaldo_revisiones",
+  "tag": "HOTELES",
+  "title": "Aguinaldo: *revisiones desde el 15*",
+  "sub": "La Secretaría del Trabajo estatal supervisará a <b>5,025 empresas</b> del 15 de diciembre al 30 de marzo. ¿No te pagan antes del 20? Escribe a <b>padtplaya@stypsqroo.gob.mx</b> o llama a Profedet: <b>800&nbsp;911&nbsp;7877</b>.",
+  "source": "Heraldo de México Q. Roo",
+  "date": "25 nov y 1 dic 2026"
+ }
+]
