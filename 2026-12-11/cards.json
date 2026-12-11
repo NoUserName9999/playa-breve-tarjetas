@@ -1,0 +1,88 @@
+[
+ {
+  "file": "01_hoteles_aguinaldo_19dic",
+  "tag": "HOTELES",
+  "big": "19",
+  "title": "de diciembre: *tu aguinaldo* ya debe estar pagado",
+  "sub": "La ley pide pagarlo <b>antes del 20</b>, y este año el 20 cae en domingo. Si no llega, tienes <b>1 año</b> para reclamar: Profedet gratis <b>800&nbsp;911&nbsp;7877</b> o CCL Playa 984&nbsp;688&nbsp;5709.",
+  "source": "Diario Puntual · El Imparcial · Profedet",
+  "date": "10 dic 2026"
+ },
+ {
+  "file": "02_clima_viernes_norte",
+  "tag": "CLIMA",
+  "big": "27°",
+  "title": "Viernes *con norte y nubes*",
+  "sub": "Máxima de <b>27&nbsp;°C</b>, mínima de 23&nbsp;°C y viento del noreste de 26 a 45&nbsp;km/h. <b>Sábado con lluvia</b> (25 a 50&nbsp;mm en la costa) y olas de hasta 2.5&nbsp;m.",
+  "source": "Meteored Playa · SMN vía Heraldo Q. Roo",
+  "date": "11 dic 2026"
+ },
+ {
+  "file": "03_tesirve_celular_curp",
+  "tag": "TE SIRVE",
+  "big": "15",
+  "title": "de diciembre: *registra tu celular* con tu CURP",
+  "sub": "Ese día vencen las líneas que terminan en <b>8</b>; las que terminan en 9 tienen hasta el 31. Es <b>gratis</b> en registratulinea.crt.gob.mx o con tu compañía. No uses enlaces que te lleguen por mensaje.",
+  "source": "Heraldo Q. Roo · Publimetro",
+  "date": "8 dic 2026"
+ },
+ {
+  "file": "04_playas_punta_esmeralda",
+  "tag": "PLAYAS",
+  "title": "Punta Esmeralda: *reapertura prevista* el 15",
+  "sub": "Según Obras Públicas municipal, la fecha es <b>tentativa</b>. El acceso tendrá adocreto, luminarias, <b>estacionamiento</b> y guía táctil para personas ciegas.",
+  "source": "Heraldo Q. Roo · NewsDayCaribe",
+  "date": "9 dic 2026"
+ },
+ {
+  "file": "05_sargazo_conabio_semana",
+  "tag": "SARGAZO",
+  "big": "73",
+  "title": "toneladas previstas *para todo Q. Roo*",
+  "sub": "El pronóstico de Conabio del 9 al 15 de diciembre marca <b>arribazón muy baja</b> en los 15 tramos del Caribe mexicano. El sábado llega lluvia y oleaje: revisa tu playa antes de ir.",
+  "source": "Conabio SATsum vía Quinta Fuerza",
+  "date": "9 dic 2026"
+ },
+ {
+  "file": "06_colonias_lotes_regularizacion",
+  "tag": "COLONIAS",
+  "big": "1,600",
+  "title": "lotes *por regularizar* en Playa",
+  "sub": "San Judas Tadeo, Puerto Palma y Puerto Aventuras van al <b>50%</b>, según Vivienda municipal. <b>Pagos a \"líderes\" o particulares no acreditan propiedad.</b>",
+  "source": "Heraldo Q. Roo",
+  "date": "10 dic 2026"
+ },
+ {
+  "file": "07_hoteles_dias_solidarios_cifras",
+  "tag": "HOTELES",
+  "title": "CROC: *2 mil hoteleros* usaron el esquema solidario",
+  "sub": "Son cerca del <b>10%</b> de sus 20 mil afiliados, siempre por acuerdo, según el sindicato. ¿Te lo impusieron sin firmar? Asesoría gratis: <b>Profedet 800&nbsp;911&nbsp;7877</b>.",
+  "source": "24 Horas",
+  "date": "9 dic 2026"
+ },
+ {
+  "file": "08_cultura_desfile_navideno",
+  "tag": "CULTURA",
+  "title": "*Desfile navideño* por la Quinta el domingo 20",
+  "sub": "Desde hoy, carrusel en Plaza 28 de Julio de <b>18:30 a 23:00</b>. Concursos del 17 al 20 a las 19:00 con más de <b>$100 mil</b> en premios.",
+  "source": "Ayuntamiento vía Noticaribe · Quinta Fuerza",
+  "date": "9 dic 2026"
+ },
+ {
+  "file": "09_turismo_aeropuerto_pasajeros",
+  "tag": "TURISMO",
+  "big": "1.5 M",
+  "title": "de pasajeros *menos este año*",
+  "sub": "De enero a noviembre, el aeropuerto de Cancún bajó <b>5.8%</b>, según ASUR; los internacionales cayeron 6.6%. En noviembre, los nacionales <b>subieron 3.3%</b>.",
+  "source": "ASUR vía Por Esto · Diario de Yucatán",
+  "date": "9 dic 2026"
+ },
+ {
+  "file": "10_hoteles_pequenos_temporada",
+  "tag": "HOTELES",
+  "title": "Pequeños hoteles esperan *más de 70%* en Navidad",
+  "sub": "Y <b>más de 80% en Año Nuevo</b>, según su asociación en Playa. ¿Te contratan por temporada? Pide contrato por escrito y tu <b>alta en el IMSS</b>.",
+  "source": "Marcrix Noticias · Heraldo Q. Roo",
+  "date": "3 dic 2026"
+ }
+]
