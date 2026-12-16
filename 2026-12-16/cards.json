@@ -1,0 +1,88 @@
+[
+ {
+  "file": "01_hoteles_camiones_personal",
+  "tag": "HOTELES",
+  "title": "CROC revisa *camiones de personal* hotelero",
+  "sub": "Checan llantas, frenos, cinturones y seguro vigente. Si tu unidad está en mal estado, <b>repórtalo a tu delegado sindical</b>: en un hotel, la empresa ya tuvo que cambiar un camión.",
+  "source": "De Luna Noticias",
+  "date": "15 dic 2026"
+ },
+ {
+  "file": "02_clima_miercoles_norte",
+  "tag": "CLIMA",
+  "big": "26°",
+  "title": "Hoy: *lluvia y norte* en Playa",
+  "sub": "Máxima de <b>26&nbsp;°C</b>, mínima de 21&nbsp;°C y <b>80% de probabilidad de lluvia</b>. Rachas de 40 a 60&nbsp;km/h; el oleaje baja por la tarde.",
+  "source": "Meteored Playa · SMN vía Noticaribe",
+  "date": "16 dic 2026"
+ },
+ {
+  "file": "03_tesirve_vacaciones_sep",
+  "tag": "TE SIRVE",
+  "big": "18",
+  "title": "de diciembre: *se acaban las clases* de 2026",
+  "sub": "Preescolar, primaria y secundaria <b>regresan el jueves 7 de enero</b>. El 6 de enero, Día de Reyes, tampoco hay clases.",
+  "source": "Calendario SEP vía Récord · El Imparcial",
+  "date": "9 dic 2026"
+ },
+ {
+  "file": "04_tesirve_angeles_verdes",
+  "tag": "TE SIRVE",
+  "title": "¿Te quedaste en la 307? *Llama al 078*",
+  "sub": "Los <b>Ángeles Verdes</b> (auxilio vial federal) recorren la 307 de Puerto Morelos a Tulum y Cozumel, de <b>8:00 a 20:00</b>. También puedes pedirlos con su app.",
+  "source": "Luces del Siglo · Noticaribe",
+  "date": "14 dic 2026"
+ },
+ {
+  "file": "05_sargazo_semaforo_14dic",
+  "tag": "SARGAZO",
+  "big": "0",
+  "title": "puntos con *sargazo excesivo* en Q. Roo",
+  "sub": "Semáforo del 14 de diciembre: <b>122 de 140 puntos en nivel bajo</b>. Hay focos moderados o abundantes en <b>Puerto Morelos, Akumal y Cozumel</b>.",
+  "source": "Semáforo del Sargazo vía Quintana Roo Hoy",
+  "date": "14 dic 2026"
+ },
+ {
+  "file": "06_precios_jitomate",
+  "tag": "PRECIOS",
+  "big": "$113",
+  "title": "el kilo de *jitomate* en un super de Playa",
+  "sub": "Es de los precios más altos del país, según el sondeo de <b>Profeco</b>; el promedio nacional del saladet es <b>$47.89</b>. Compara antes de comprar.",
+  "source": "Profeco vía Publimetro · Por Esto",
+  "date": "14 dic 2026"
+ },
+ {
+  "file": "07_trabajo_propinas",
+  "tag": "TRABAJO",
+  "title": "Tus propinas *son parte de tu salario*",
+  "sub": "La Ley Federal del Trabajo (art. 346) dice que el patrón <b>no puede quedarse ni repartirse</b> las propinas. Si te las retienen: Profedet gratis <b>800&nbsp;911&nbsp;7877</b>.",
+  "source": "Ley Federal del Trabajo · Marcrix Noticias",
+  "date": "16 dic 2026"
+ },
+ {
+  "file": "08_cultura_luces_navidad",
+  "tag": "CULTURA",
+  "title": "Navidad en Playa: *luces y pista de hielo*",
+  "sub": "Árbol y Gran Carrusel gratis en la <b>Plaza 28 de Julio</b>; pista de hielo en el primer parque de <b>Villas del Sol</b>. Diario de <b>18:30 a 23:00</b>, hasta el 6 de enero.",
+  "source": "Heraldo de México Q. Roo · Playense",
+  "date": "15 dic 2026"
+ },
+ {
+  "file": "09_hoteles_chicos_ocupacion",
+  "tag": "HOTELES",
+  "big": "50–60%",
+  "title": "de cuartos ocupados en *hoteles chicos*",
+  "sub": "Según pequeños hoteleros y trabajadores consultados por Por Esto. Si estás en <b>días solidarios</b> o te bajaron el sueldo, asesoría gratis: Profedet <b>800&nbsp;911&nbsp;7877</b>.",
+  "source": "Por Esto",
+  "date": "13 dic 2026"
+ },
+ {
+  "file": "10_trabajo_jornada_46",
+  "tag": "TRABAJO",
+  "big": "46",
+  "title": "horas a la semana: *nueva jornada* en 2027",
+  "sub": "Desde el <b>1 de enero</b> la jornada máxima baja de 48 a 46 horas, <b>sin bajar tu sueldo</b>. Luego: 44 en 2028, 42 en 2029 y 40 en 2030.",
+  "source": "STPS vía Sol Quintana Roo · De Luna",
+  "date": "16 dic 2026"
+ }
+]
