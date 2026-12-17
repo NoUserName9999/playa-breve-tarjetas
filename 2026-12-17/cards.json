@@ -1,0 +1,84 @@
+[
+{
+"file": "01_trabajo_registro_jornada",
+"tag": "TRABAJO",
+"title": "Nuevas reglas: *tus horas de trabajo* se registran",
+"sub": "Según la STPS (DOF, 16 de diciembre), las empresas con más de 250 empleados deben tener el registro electrónico <b>antes del 1 de mayo de 2027</b>. Puedes revisarlo y <b>pedir correcciones en 15 días</b>.",
+"source": "STPS vía Quinta Fuerza e Intolerancia Diario",
+"date": "17 dic 2026"
+},
+{
+"file": "02_clima_jueves_lluvia",
+"tag": "CLIMA",
+"title": "Jueves *con lluvia* y viento del norte",
+"sub": "Máxima de <b>26&nbsp;°C</b>, mínima de 22&nbsp;°C y hasta <b>76% de probabilidad de lluvia</b> por la tarde. El SMN prevé lluvias fuertes en la costa por el frente frío 13 y olas de 1.5 a 2.5&nbsp;m.",
+"source": "SMN · pronóstico Playa del Carmen (tutiempo)",
+"date": "17 dic 2026"
+},
+{
+"file": "03_tesirve_predial_2027",
+"tag": "TE SIRVE",
+"big": "25%",
+"title": "de descuento *en tu predial* 2027",
+"sub": "Si pagas del <b>1 al 15 de enero</b>; 15% del 16 al 31 de enero y 10% en febrero. Jubilados, pensionados, adultos mayores y personas con discapacidad: <b>50%</b>.",
+"source": "Ayuntamiento de Playa del Carmen (Cabildo)",
+"date": "17 dic 2026"
+},
+{
+"file": "04_luz_tarifa_cfe",
+"tag": "LUZ",
+"title": "CFE analiza *bajar la tarifa* de luz en Playa",
+"sub": "Se pidió pasar de la tarifa <b>1B a la 1D</b>, que tiene más subsidio para climas cálidos. Según la directora de CFE, la solicitud está <b>en análisis</b> con Energía y Hacienda.",
+"source": "Mañanera 16 dic vía Noticaribe y Quinta Fuerza",
+"date": "17 dic 2026"
+},
+{
+"file": "05_sargazo_mamitas_semaforo",
+"tag": "SARGAZO",
+"title": "Marina retira *sargazo y alga roja* en Mamitas",
+"sub": "Juntaron los montículos el martes y se los llevaron el miércoles. En el semáforo del 16 de diciembre, <b>127 de 140 puntos</b> de Q.&nbsp;Roo están en nivel bajo o sin sargazo.",
+"source": "Noticaribe · Semáforo del Sargazo (SEMA)",
+"date": "17 dic 2026"
+},
+{
+"file": "06_tesirve_bancos_cerrados",
+"tag": "TE SIRVE",
+"title": "*Bancos cerrados* el 25 de diciembre y el 1 de enero",
+"sub": "Así lo marca el calendario de la <b>CNBV</b>. El 24 de diciembre las sucursales abren normal. <b>Cajeros y apps sí funcionan.</b>",
+"source": "CNBV vía Expansión · DOF",
+"date": "17 dic 2026"
+},
+{
+"file": "07_hoteles_ley_silla",
+"tag": "HOTELES",
+"title": "¿Trabajas de pie? *Tienes derecho a una silla*",
+"sub": "La <b>Ley Silla</b> obliga al patrón a darte sillas con respaldo para descansar durante tu turno. Si no te la dan, asesoría gratis: <b>Profedet 800&nbsp;911&nbsp;7877</b>.",
+"source": "Ley Federal del Trabajo · CROC",
+"date": "17 dic 2026"
+},
+{
+"file": "08_cultura_omayan_fest",
+"tag": "CULTURA",
+"title": "Sábado: *DJs de Playa gratis* en Portal Maya",
+"sub": "<b>Omayan Fest</b>, de 15:00 a 24:00, con 16 DJs jóvenes de la ciudad. <b>Entrada libre.</b>",
+"source": "Ayuntamiento de Playa del Carmen",
+"date": "17 dic 2026"
+},
+{
+"file": "09_salud_influenza",
+"tag": "SALUD",
+"big": "30",
+"title": "casos de *influenza* en Q. Roo",
+"sub": "Y 2 muertes en lo que va de la temporada, según datos de Salud. La <b>campaña de vacunación sigue hasta el 3 de abril</b>: pregunta en tu centro de salud o en el IMSS.",
+"source": "Ruptura360 con datos de Salud",
+"date": "17 dic 2026"
+},
+{
+"file": "10_hoteles_extorsion",
+"tag": "HOTELES",
+"title": "Si te llaman para extorsionarte: *cuelga y denuncia*",
+"sub": "El Ayuntamiento dio el primer taller antiextorsión para personal hotelero. Emergencias: <b>911</b>. Denuncia anónima: <b>089</b>.",
+"source": "Ayuntamiento de Playa del Carmen · Noticaribe",
+"date": "17 dic 2026"
+}
+]
