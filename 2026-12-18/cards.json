@@ -1,0 +1,86 @@
+[
+{
+"file": "01_hoteles_aguinaldo_domingo",
+"tag": "HOTELES",
+"big": "20",
+"title": "de diciembre: vence *tu aguinaldo*",
+"sub": "Es este domingo. La ley marca <b>mínimo 15 días de salario</b>, también si dejaste el trabajo en el año. Si no te pagan, queja gratis en <b>Profedet: 800 911 7877</b>.",
+"source": "STyPS Q. Roo vía Luces del Siglo · Profedet",
+"date": "18 dic 2026"
+},
+{
+"file": "02_luz_corte_cfe_hoy",
+"tag": "LUZ",
+"title": "Hoy: *corte de luz* en unas 20 colonias",
+"sub": "De <b>8:00 a 16:00</b> por obras de CFE en la subestación Zac Nicte. Entre ellas: <b>Centro, 28 de Julio, Colosio, Ejido, El Petén, Bali y Pescadores</b>. Carga tu celular y guarda agua.",
+"source": "Ayuntamiento de Playa · Noticaribe · Por Esto",
+"date": "18 dic 2026"
+},
+{
+"file": "03_clima_viernes_frente13",
+"tag": "CLIMA",
+"title": "Viernes *con lluvia* y viento del norte",
+"sub": "Máxima de <b>27&nbsp;°C</b>, mínima de 22&nbsp;°C y lluvia sobre todo en la mañana. Por el frente frío 13, el SMN prevé <b>rachas de 30 a 50&nbsp;km/h</b> y chubascos el fin de semana.",
+"source": "SMN vía Heraldo Q. Roo · Meteored",
+"date": "18 dic 2026"
+},
+{
+"file": "04_tesirve_profeco_navidad",
+"tag": "TE SIRVE",
+"title": "Precios inflados: *denuncia en Profeco*",
+"sub": "Hasta el <b>31 de diciembre</b> Profeco revisa precios en súper, restaurantes, panaderías y farmacias. Guarda tu ticket y llama al <b>800 468 8722</b>.",
+"source": "Profeco vía Publimetro y Expansión",
+"date": "18 dic 2026"
+},
+{
+"file": "05_sargazo_marina_diciembre",
+"tag": "SARGAZO",
+"title": "Marina: el sargazo *sigue llegando* en diciembre",
+"sub": "Según la Secretaría de Marina, sigue arribando sargazo y también alga roja; planea <b>reforzar la limpieza</b> en Playa del Carmen. En el semáforo del 16 de diciembre, <b>ningún punto</b> de Q.&nbsp;Roo estaba en nivel excesivo.",
+"source": "Semar vía Heraldo · Semáforo del Sargazo",
+"date": "18 dic 2026"
+},
+{
+"file": "06_salud_linea_vida",
+"tag": "SALUD",
+"title": "Diciembre: si te sientes mal, *pide ayuda*",
+"sub": "Salud municipal dice que en estas fechas suben los casos de depresión. La <b>Línea de la Vida</b> atiende gratis las 24 horas: <b>800 911 2000</b>. En emergencia, 911.",
+"source": "Salud Municipal vía Noticaribe · Línea de la Vida",
+"date": "18 dic 2026"
+},
+{
+"file": "07_empleo_vacantes_hoteles",
+"tag": "EMPLEO",
+"big": "300",
+"title": "vacantes de hotel en *una semana*",
+"sub": "Según la CROC, la temporada alta abrió <b>hasta 300 plazas</b> en hoteles de Playa. Busca ofertas en el <b>Portal del Empleo (empleo.gob.mx)</b> y en la oficina de empleo del Ayuntamiento.",
+"source": "CROC vía Noticaribe",
+"date": "18 dic 2026"
+},
+{
+"file": "08_medio_ambiente_fondo_marino",
+"tag": "MEDIO AMBIENTE",
+"big": "6 ton",
+"title": "de basura sacadas del *fondo del mar*",
+"sub": "En <b>165 limpiezas submarinas</b> con voluntarios, escuelas y empresas desde octubre de 2024, según la Zofemat de Playa del Carmen.",
+"source": "Zofemat Playa del Carmen vía Ruptura360",
+"date": "18 dic 2026"
+},
+{
+"file": "09_movilidad_tren_maya",
+"tag": "MOVILIDAD",
+"title": "Tren Maya *Cancún–Playa*: horarios",
+"sub": "De Cancún a Playa: <b>6:45 y 10:30</b>. De Playa a Cancún: <b>7:47 y 12:00</b>. El viaje dura unos 49 minutos. Reserva en <b>trenmaya.gob.mx</b> y confirma antes de ir.",
+"source": "Tren Maya vía Heraldo Q. Roo",
+"date": "18 dic 2026"
+},
+{
+"file": "10_hoteles_frente_sindical",
+"tag": "HOTELES",
+"big": "27,000",
+"title": "trabajadores en un *nuevo frente sindical*",
+"sub": "Seis sindicatos formaron el <b>Frente Amplio Sindical de Quintana Roo</b> y dicen que buscarán diálogo con patrones sobre las condiciones en hoteles y restaurantes. La cifra es de los propios sindicatos.",
+"source": "Heraldo Q. Roo · Ruptura360",
+"date": "18 dic 2026"
+}
+]
